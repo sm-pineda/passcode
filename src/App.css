@@ -1,0 +1,100 @@
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f7f1e3; 
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.wrapper {
+  background-color: #fdf9f0; 
+  padding: 25px;
+  border-radius: 30px;
+  box-shadow: 8px 8px 0px rgba(29, 61, 110, 0.1);
+  border: 4px solid #1d3d6e;
+  width: 340px; 
+}
+
+.panel {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.display {
+  background-color: #1d3d6e; 
+  color: #fdf9f0;
+  padding: 18px 10px;
+  border-radius: 12px;
+  text-align: center;
+  font-size: 1.1rem; 
+  font-weight: bold;
+  letter-spacing: 1px;
+  min-height: 1.5em;
+  box-shadow: inset 4px 4px 0px rgba(0, 0, 0, 0.2);
+  text-transform: uppercase;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.keypad {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 10px;
+}
+
+button {
+  cursor: pointer;
+  background-color: #f48c3d; 
+  color: white;
+  border: none;
+  padding: 15px 0; 
+  font-size: 1.1rem;
+  font-weight: bold;
+  border-radius: 12px; 
+  transition: transform 0.1s, filter 0.2s;
+  box-shadow: 0 4px 0 #c16a2a;
+}
+
+button:hover {
+  filter: brightness(1.05);
+  transform: translateY(-1px);
+}
+
+button:active {
+  transform: translateY(2px);
+  box-shadow: 0 0px 0 #c16a2a;
+}
+
+button.control {
+  background-color: #ffb84c; 
+  font-size: 0.75rem;
+  box-shadow: 0 4px 0 #d1963e;
+}
+
+button.name {
+  background-color: #7da0ca; 
+  box-shadow: 0 4px 0 #5a7ba3;
+}
+
+button.subj {
+  background-color: #ffb84c; 
+  box-shadow: 0 4px 0 #d1963e;
+}
+
+button.enter {
+  background-color: #ffb84c; 
+  box-shadow: 0 4px 0 #d1963e;
+}
+
+button.reset {
+  background-color: #ffb84c; 
+  box-shadow: 0 4px 0 #d1963e;
+}
+
+button.pin {
+  background-color: #1d3d6e;
+  box-shadow: 0 4px 0 #102441;
+}
